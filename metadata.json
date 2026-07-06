@@ -1,0 +1,6 @@
+{
+  "name": "WMSystem Inventory",
+  "description": "Warehouse Management System (Admin Portal) with real-time operations hub, master data directory, import wizard, and live AI-powered stock optimization predictions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
